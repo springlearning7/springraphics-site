@@ -72,7 +72,7 @@ const I18N = {
     'nav.about': 'About us',
     'nav.work': 'Portfolio',
     'nav.contact': 'Contact',
-    'cta.meet': 'Free meeting',
+    'cta.meet': 'Book a meeting',
     'cta.wa': 'Message us on WhatsApp',
     'cta.work': 'See the portfolio',
     'hero.eyebrow': '3D · Animation · Digital strategy',
